@@ -2,7 +2,7 @@
 
 ## RG Streaming Architecture Diagram
 
-![RG Streaming Architecture Diagram](Images/rg-steaming-architecture-diagram.png)
+![RG Streaming Architecture Diagram](Images/rg-steaming-architecture-diagram.jpg)
 
 ## Accessing RG Streaming
 
