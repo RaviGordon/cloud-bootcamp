@@ -1,0 +1,121 @@
+Understanding File Permissions
+
+Numeric Mode
+
+In numeric mode, permissions are represented by three digits:
+
+
+
+
+
+First digit: Owner permissions
+
+
+
+Second digit: Group permissions
+
+
+
+Third digit: Others permissions
+
+Each digit is calculated by adding:
+
+
+
+
+
+4 for read permission
+
+
+
+2 for write permission
+
+
+
+1 for execute permission
+
+Examples:
+
+
+
+
+
+644 = Owner can read and write (6), Group can read (4), Others can read (4)
+
+
+
+755 = Owner can read, write, and execute (7), Group can read and execute (5), Others can read and execute (5)
+
+Symbolic Mode
+
+In symbolic mode, permissions are modified using symbols:
+
+
+
+
+
+u: User/Owner
+
+
+
+g: Group
+
+
+
+o: Others
+
+
+
+a: All
+
+Operators:
+
+
+
+
+
++: Add permission
+
+
+
+-: Remove permission
+
+
+
+=: Set exact permission
+
+Examples:
+
+
+
+
+
+u+x: Add execute permission for the owner
+
+
+
+g-w: Remove write permission from the group
+
+
+
+a=r: Set read-only permission for all
+
+What This Exercise Teaches You
+
+
+
+
+
+Permission Management: How to modify file permissions using both numeric and symbolic notation
+
+
+
+Security Principles: Understanding the importance of appropriate access controls
+
+
+
+File System Operations: Practical experience with common file permission commands
+
+
+
+Verification Practices: The importance of verifying changes after making modifications
